@@ -1,0 +1,67 @@
+[
+  {
+    "version": 2,
+    "timestamp": "2026-08-15T10:01:00Z",
+    "eventId": "evt_part_2",
+    "userId": "bob",
+    "action": "vote",
+    "conflictType": "destination_conflict",
+    "date": "2026-08-20",
+    "candidates": [
+      {
+        "userId": "alice",
+        "destination": "Paris",
+        "budget": 600
+      },
+      {
+        "userId": "bob",
+        "destination": "Tokyo",
+        "budget": 1000
+      }
+    ],
+    "resolution": {
+      "policy": "AI_MODEL",
+      "explanation": "AI model selected Paris (voted by alice) with priority score 0.04. Single budget proposed. No resolution needed.",
+      "winningDestination": "Paris",
+      "winningBudget": 600,
+      "voterScores": {
+        "alice": 0.04,
+        "bob": 0.0
+      },
+      "losers": [
+        "bob"
+      ],
+      "imputed": {}
+    }
+  },
+  {
+    "version": 3,
+    "timestamp": "2026-08-15T10:02:00Z",
+    "eventId": "evt_part_3",
+    "userId": "alice",
+    "action": "edit",
+    "conflictType": "budget_conflict",
+    "date": "2026-08-20",
+    "candidates": [
+      {
+        "userId": "alice",
+        "destination": "Tokyo",
+        "budget": 700
+      },
+      {
+        "userId": "bob",
+        "destination": "Tokyo",
+        "budget": 1000
+      }
+    ],
+    "resolution": {
+      "policy": "AI_MODEL",
+      "explanation": "AI weighted average budget selected: 820 based on: alice (score 3, budget 700), bob (score 2, budget 1000).",
+      "winningDestination": "Tokyo",
+      "winningBudget": 820,
+      "voterScores": {},
+      "losers": [],
+      "imputed": {}
+    }
+  }
+]

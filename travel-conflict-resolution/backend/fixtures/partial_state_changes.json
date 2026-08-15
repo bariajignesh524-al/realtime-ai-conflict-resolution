@@ -1,0 +1,60 @@
+[
+  {
+    "eventId": "evt_part_1",
+    "userId": "alice",
+    "timestamp": "2026-08-15T10:00:00Z",
+    "action": "vote",
+    "payload": {
+      "destination": "Paris",
+      "date": "2026-08-20",
+      "budget": 600,
+      "preferences": ["culture"]
+    }
+  },
+  {
+    "eventId": "evt_part_2",
+    "userId": "bob",
+    "timestamp": "2026-08-15T10:01:00Z",
+    "action": "vote",
+    "payload": {
+      "destination": "Tokyo",
+      "date": "2026-08-20",
+      "budget": 1000,
+      "preferences": ["food"]
+    }
+  },
+  {
+    "eventId": "evt_part_3",
+    "userId": "alice",
+    "timestamp": "2026-08-15T10:02:00Z",
+    "action": "edit",
+    "payload": {
+      "destination": "Tokyo",
+      "date": "2026-08-20",
+      "budget": 700,
+      "preferences": ["culture", "food"]
+    }
+  },
+  {
+    "eventId": "evt_part_4",
+    "userId": "bob",
+    "timestamp": "2026-08-15T10:03:00Z",
+    "action": "cancel",
+    "payload": {
+      "destination": "Tokyo",
+      "date": "2026-08-20"
+    }
+  },
+  {
+    "eventId": "evt_part_5",
+    "userId": "alice",
+    "timestamp": "2026-08-15T10:04:00Z",
+    "action": "edit",
+    "payload": {
+      "destination": "Tokyo",
+      "date": "2026-08-20",
+      "budget": 750,
+      "preferences": ["culture", "food", "anime"]
+    }
+  }
+]

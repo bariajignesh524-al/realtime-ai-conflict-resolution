@@ -1,0 +1,38 @@
+[
+  {
+    "eventId": "evt_late_1",
+    "userId": "alice",
+    "timestamp": "2026-08-15T10:00:00Z",
+    "action": "vote",
+    "payload": {
+      "destination": "Paris",
+      "date": "2026-08-20",
+      "budget": 600,
+      "preferences": ["culture"]
+    }
+  },
+  {
+    "eventId": "evt_late_2",
+    "userId": "charlie",
+    "timestamp": "2026-08-15T10:05:00Z",
+    "action": "vote",
+    "payload": {
+      "destination": "London",
+      "date": "2026-08-20",
+      "budget": 400,
+      "preferences": ["shopping"]
+    }
+  },
+  {
+    "eventId": "evt_late_3",
+    "userId": "bob",
+    "timestamp": "2026-08-15T10:02:00Z",
+    "action": "vote",
+    "payload": {
+      "destination": "Tokyo",
+      "date": "2026-08-20",
+      "budget": 800,
+      "preferences": ["food"]
+    }
+  }
+]

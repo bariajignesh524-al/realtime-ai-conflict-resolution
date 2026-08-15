@@ -1,0 +1,32 @@
+[
+  {
+    "version": 2,
+    "timestamp": "2026-08-15T10:01:00Z",
+    "eventId": "evt_dup_2",
+    "userId": "bob",
+    "action": "vote",
+    "conflictType": "budget_conflict",
+    "date": "2026-08-20",
+    "candidates": [
+      {
+        "userId": "alice",
+        "destination": "Paris",
+        "budget": 600
+      },
+      {
+        "userId": "bob",
+        "destination": "Paris",
+        "budget": 800
+      }
+    ],
+    "resolution": {
+      "policy": "AI_MODEL",
+      "explanation": "AI weighted average budget selected: 680 based on: alice (score 3, budget 600), bob (score 2, budget 800).",
+      "winningDestination": "Paris",
+      "winningBudget": 680,
+      "voterScores": {},
+      "losers": [],
+      "imputed": {}
+    }
+  }
+]

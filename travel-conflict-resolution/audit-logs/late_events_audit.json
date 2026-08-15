@@ -1,0 +1,79 @@
+[
+  {
+    "version": 2,
+    "timestamp": "2026-08-15T10:02:00Z",
+    "eventId": "evt_late_3",
+    "userId": "bob",
+    "action": "vote",
+    "conflictType": "destination_conflict",
+    "date": "2026-08-20",
+    "candidates": [
+      {
+        "userId": "alice",
+        "destination": "Paris",
+        "budget": 600
+      },
+      {
+        "userId": "bob",
+        "destination": "Tokyo",
+        "budget": 800
+      }
+    ],
+    "resolution": {
+      "policy": "AI_MODEL",
+      "explanation": "AI model selected Paris (voted by alice) with priority score 0.04. Single budget proposed. No resolution needed.",
+      "winningDestination": "Paris",
+      "winningBudget": 600,
+      "voterScores": {
+        "alice": 0.04,
+        "bob": 0.0
+      },
+      "losers": [
+        "bob"
+      ],
+      "imputed": {}
+    }
+  },
+  {
+    "version": 3,
+    "timestamp": "2026-08-15T10:05:00Z",
+    "eventId": "evt_late_2",
+    "userId": "charlie",
+    "action": "vote",
+    "conflictType": "destination_conflict",
+    "date": "2026-08-20",
+    "candidates": [
+      {
+        "userId": "alice",
+        "destination": "Paris",
+        "budget": 600
+      },
+      {
+        "userId": "bob",
+        "destination": "Tokyo",
+        "budget": 800
+      },
+      {
+        "userId": "charlie",
+        "destination": "London",
+        "budget": 400
+      }
+    ],
+    "resolution": {
+      "policy": "AI_MODEL",
+      "explanation": "AI model selected Paris (voted by alice) with priority score 0.04. Single budget proposed. No resolution needed.",
+      "winningDestination": "Paris",
+      "winningBudget": 600,
+      "voterScores": {
+        "alice": 0.04,
+        "bob": 0.0,
+        "charlie": 0.0
+      },
+      "losers": [
+        "bob",
+        "charlie"
+      ],
+      "imputed": {}
+    }
+  }
+]
